@@ -15,7 +15,7 @@ A fun and interactive party game that generates random challenges for social gat
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/bingo.git
+git clone https://github.com/mrconter1/bingo.git
 cd bingo
 ```
 
@@ -29,7 +29,7 @@ npm install
 npm run dev
 ```
 
-4. Open [http://localhost:3001](http://localhost:3001) in your browser
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
 ## 🎮 How to Play
 
@@ -41,7 +41,7 @@ npm run dev
 
 ## 🛠️ Built With
 
-- Next.js 14
+- Next.js 15
 - TypeScript
 - Tailwind CSS
 - Local Storage for persistence
